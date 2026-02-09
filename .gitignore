@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS junk
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Ignore README
+README.md
+readme.md
